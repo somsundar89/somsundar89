@@ -1,5 +1,5 @@
 # 💫 About Me:
-💼 Sr. Server Engineer- to 🎯 Currently Learning AI<br>🧠 Artificial Intelligence (AI)<br>🤖 Machine Learning (ML)<br>🧬 Deep Learning<br>📊 Data Science<br>📈 Data Analytics<br>
+💼 Sr. Infrastructure Engineer- to 🎯 Currently Learning AI<br>🧠 Artificial Intelligence (AI)<br>🤖 Machine Learning (ML)<br>🧬 Deep Learning<br>📊 Data Science<br>📈 Data Analytics<br>
 
 
 ## 🌐 Socials:
